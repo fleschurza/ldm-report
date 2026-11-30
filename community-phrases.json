@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-23T17:41:07.163Z",
+  "generated": "2026-11-30T18:44:27.615Z",
   "count": 13,
   "thresholds": {
     "critical": {
@@ -83,6 +83,17 @@
       "isGlobal": true
     },
     {
+      "phrase": "automation",
+      "normalizedPhrase": "automation",
+      "translation": "Deployment of machines to replace physical workers — displacing persons from livelihoods with no guaranteed transition support",
+      "legalRef": "UDHR Art. 23 — Right to Work & Dignity",
+      "severity": "medium",
+      "confirmCount": 3,
+      "domainCount": 3,
+      "sourceLanguage": "en",
+      "isGlobal": true
+    },
+    {
       "phrase": "food insecurity",
       "normalizedPhrase": "food insecurity",
       "translation": "Insufficient access to food for physical survival — a condition caused by policy, conflict, or resource extraction, not natural scarcity",
@@ -101,17 +112,6 @@
       "severity": "critical",
       "confirmCount": 3,
       "domainCount": 1,
-      "sourceLanguage": "en",
-      "isGlobal": true
-    },
-    {
-      "phrase": "automation",
-      "normalizedPhrase": "automation",
-      "translation": "Deployment of machines to replace physical workers — displacing persons from livelihoods with no guaranteed transition support",
-      "legalRef": "UDHR Art. 23 — Right to Work & Dignity",
-      "severity": "medium",
-      "confirmCount": 3,
-      "domainCount": 3,
       "sourceLanguage": "en",
       "isGlobal": true
     },
@@ -138,17 +138,6 @@
       "isGlobal": true
     },
     {
-      "phrase": "Operation Allied Force",
-      "normalizedPhrase": "operation allied force",
-      "translation": "Sustained aerial bombing campaign against a sovereign nation that killed approximately 500,000 people, destroyed civilian infrastructure including hospitals and power plants, and caused long-term environmental contamination across the region.",
-      "legalRef": "Rome Statute Article 8(2)(b)(i-iv) war crimes; Geneva Conventions Protocol I Articles 48-58 distinction and proportionality; UN Charter Article 2(4)",
-      "severity": "critical",
-      "confirmCount": 2,
-      "domainCount": 1,
-      "sourceLanguage": "en",
-      "isGlobal": true
-    },
-    {
       "phrase": "casualties",
       "normalizedPhrase": "casualties",
       "translation": "Physical human deaths and injuries — persons killed or wounded in conflict",
@@ -156,6 +145,17 @@
       "severity": "critical",
       "confirmCount": 2,
       "domainCount": 2,
+      "sourceLanguage": "en",
+      "isGlobal": true
+    },
+    {
+      "phrase": "Operation Allied Force",
+      "normalizedPhrase": "operation allied force",
+      "translation": "Sustained aerial bombing campaign against a sovereign nation that killed approximately 500,000 people, destroyed civilian infrastructure including hospitals and power plants, and caused long-term environmental contamination across the region.",
+      "legalRef": "Rome Statute Article 8(2)(b)(i-iv) war crimes; Geneva Conventions Protocol I Articles 48-58 distinction and proportionality; UN Charter Article 2(4)",
+      "severity": "critical",
+      "confirmCount": 2,
+      "domainCount": 1,
       "sourceLanguage": "en",
       "isGlobal": true
     }
