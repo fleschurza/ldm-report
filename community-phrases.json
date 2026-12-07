@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T18:44:27.615Z",
+  "generated": "2026-12-07T18:47:47.784Z",
   "count": 13,
   "thresholds": {
     "critical": {
@@ -22,7 +22,7 @@
       "translation": "Physical persons and living communities with real interests at stake",
       "legalRef": "UDHR Art. 1 — Right to Dignity / UDHR Art. 21 — Right to Participation",
       "severity": "medium",
-      "confirmCount": 11,
+      "confirmCount": 12,
       "domainCount": 9,
       "sourceLanguage": "en",
       "isGlobal": true
@@ -116,17 +116,6 @@
       "isGlobal": true
     },
     {
-      "phrase": "Remigration",
-      "normalizedPhrase": "remigration",
-      "translation": "Political euphemism for the mass forced removal of people — including citizens — on ethnic or cultural grounds; a direct habitat displacement programme",
-      "legalRef": "Rome Statute Art. 7 — Deportation / Forcible Transfer as Crime Against Humanity",
-      "severity": "critical",
-      "confirmCount": 2,
-      "domainCount": 2,
-      "sourceLanguage": "en",
-      "isGlobal": true
-    },
-    {
       "phrase": "verstärkte Angriffe im Libanon",
       "normalizedPhrase": "verstärkte angriffe im libanon",
       "translation": "Aerial and artillery bombardment of populated areas in Lebanon resulting in civilian deaths, injuries, and destruction of homes, hospitals, and infrastructure. The attacks deliberately target or recklessly disregard civilian populations and civilian objects.",
@@ -156,6 +145,17 @@
       "severity": "critical",
       "confirmCount": 2,
       "domainCount": 1,
+      "sourceLanguage": "en",
+      "isGlobal": true
+    },
+    {
+      "phrase": "Remigration",
+      "normalizedPhrase": "remigration",
+      "translation": "Political euphemism for the mass forced removal of people — including citizens — on ethnic or cultural grounds; a direct habitat displacement programme",
+      "legalRef": "Rome Statute Art. 7 — Deportation / Forcible Transfer as Crime Against Humanity",
+      "severity": "critical",
+      "confirmCount": 2,
+      "domainCount": 2,
       "sourceLanguage": "en",
       "isGlobal": true
     }
