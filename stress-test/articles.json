@@ -1,0 +1,456 @@
+{
+ "updatedAt": "2026-12-15T16:08:15.273Z",
+ "sites": {
+  "un-press": {
+   "collectedAt": "2026-12-15T16:08:15.273Z",
+   "articles": [
+    {
+     "url": "https://press.un.org/en/2026/ga12817.doc.htm",
+     "title": "As UN Secretary-General Reaches Term End, General Assembly Lauds Him for Efforts to Tackle COVID-19, Bolster Multilateralism, Mitigate Climate Change"
+    },
+    {
+     "url": "https://press.un.org/en/2026/sc16539.doc.htm",
+     "title": "As Ukrainian Children Study Underground and Cities Face Winter Power Cuts, Security Council Hears Urgent Appeals for Peace"
+    },
+    {
+     "url": "https://press.un.org/en/2026/gaab4528.doc.htm",
+     "title": "Underscoring Need to Preserve Criminal Tribunals Archives, Fifth Committee Highlights Functions of Supervising Sentences, Witness Protection"
+    },
+    {
+     "url": "https://press.un.org/en/2026/sc16538.doc.htm",
+     "title": "Security Council Discusses Progress, Challenges in Changed Syria"
+    },
+    {
+     "url": "https://press.un.org/en/2026/sc16537.doc.htm",
+     "title": "Sudan’s War Strains Chad as Armed Groups Step Up Attacks in Lake Chad Basin, Security Council Hears"
+    }
+   ]
+  },
+  "icrc-news": {
+   "collectedAt": "2026-12-15T16:08:15.273Z",
+   "articles": [
+    {
+     "url": "https://www.icrc.org/en/statement/icrc-president-international-law-divided-world-geneva-graduate-institute",
+     "title": "ICRC President: International Law in a Divided World – Part II"
+    },
+    {
+     "url": "https://www.icrc.org/en/news-release/swirmo-icrc-and-senegalese-armed-forces-bring-together-more-90-states-discuss-law-war",
+     "title": "SWIRMO: The ICRC and the Senegalese armed forces bring together more than 90 states to discuss the law of war"
+    },
+    {
+     "url": "https://www.icrc.org/en/statement/icrc-president-speaks-future-leaders-exeter-university",
+     "title": "ICRC President to University of Exeter graduates: “Please put humanity at the centre of everything you do”"
+    },
+    {
+     "url": "https://www.icrc.org/en/article/rehabilitation-education-building-iraq-prosthetics-orthotics-workforce",
+     "title": "A milestone for rehabilitation education: Building Iraq's Prosthetics and Orthotics workforce"
+    },
+    {
+     "url": "https://www.icrc.org/en/article/our-shared-legacy-22-years-physical-rehabilitation-india",
+     "title": "Our Shared Legacy: 22 Years of Physical Rehabilitation in India"
+    }
+   ]
+  },
+  "uk-gov": {
+   "collectedAt": "2026-12-15T16:08:15.273Z",
+   "articles": [
+    {
+     "url": "https://www.gov.uk/government/publications/response-fulfilling-commitment-to-bring-together-the-available-evidence-on-work-coach-and-third-party-employment-support",
+     "title": "Response fulfilling commitment to bring together the available evidence on work coach and third-party employment support"
+    },
+    {
+     "url": "https://www.gov.uk/government/news/treprostinil-atybry-approved-to-treat-pulmonary-hypertension-associated-with-interstitial-lung-disease",
+     "title": "Treprostinil (Atybry) approved to treat pulmonary hypertension associated with interstitial lung disease"
+    },
+    {
+     "url": "https://www.gov.uk/government/speeches/syria-has-made-substantial-progress-towards-eliminating-the-assad-regimes-chemical-weapons-programme-uk-statement-at-the-un-security-council",
+     "title": "Syria has made substantial progress towards eliminating the Assad regime's chemical weapons programme: UK statement at the UN Security Council"
+    },
+    {
+     "url": "https://www.gov.uk/government/news/funding-for-projects-designed-to-tackle-addiction",
+     "title": "Funding for projects designed to tackle addiction"
+    },
+    {
+     "url": "https://www.gov.uk/government/news/mhra-published-its-business-plan-for-20262027",
+     "title": "MHRA published its Business Plan for 2026/2027"
+    }
+   ]
+  },
+  "us-whitehouse": {
+   "collectedAt": "2026-12-15T16:08:15.273Z",
+   "articles": [
+    {
+     "url": "https://www.whitehouse.gov/releases/2026/12/winning-on-every-front-president-trump-secures-the-border-drains-the-swamp-and-delivers-relief-at-the-pump/",
+     "title": "Winning on Every Front: President Trump Secures the Border, Drains the Swamp, and Delivers Relief at the Pump"
+    },
+    {
+     "url": "https://www.whitehouse.gov/releases/2026/12/memorandum-of-understanding-between-the-government-of-the-united-states-of-america-and-the-government-of-the-argentine-republic-regarding-the-technology-prosperity-deal/",
+     "title": "Memorandum of Understanding Between The Government of the United States of America and the Government of the Argentine Republic Regarding the Technology Prosperity Deal"
+    },
+    {
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/",
+     "title": "Fact Sheet: President Donald J. Trump Bolsters United States’ Economic Relationship with Vietnam in Historic Trade Deal, Strengthening American Workers"
+    },
+    {
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/",
+     "title": "Joint Statement on an Agreement Between the United States of America and the Socialist Republic of Viet Nam on Reciprocal, Fair, and Balanced Trade"
+    },
+    {
+     "url": "https://www.whitehouse.gov/releases/2026/12/president-trumps-strong-leadership-delivers-historic-red-tape-cuts-and-extraordinary-growth/",
+     "title": "President Trump’s Strong Leadership Delivers Historic Red Tape Cuts and Extraordinary Growth"
+    }
+   ]
+  },
+  "worldbank-pr": {
+   "collectedAt": "2026-12-15T16:08:15.273Z",
+   "articles": [
+    {
+     "url": "https://www.worldbank.org/en/news/press-release/2026/12/09/world-bank-group-and-partners-mobilize-investments-expand-water-security-and-jobs",
+     "title": "https://www.worldbank.org/en/news/press-release/2026/12/09/world-bank-group-and-partners-mobilize-investments-expand-water-security-and-jobs"
+    },
+    {
+     "url": "https://www.worldbank.org/en/news/press-release/2026/12/12/ten-countries-announce-new-compacts-to-strengthen-health-systems",
+     "title": "Ten Countries Announce New Compacts to Strengthen Health Systems"
+    },
+    {
+     "url": "https://www.worldbank.org/en/news/press-release/2026/11/17/msmes-in-developing-countries-face-4-trillion-finance-gap",
+     "title": "MSMEs in Developing Countries Face $4 Trillion Finance Gap"
+    },
+    {
+     "url": "https://www.worldbank.org/en/news/press-release/2026/11/17/world-bank-group-puts-jobs-at-the-center-of-climate-investment-at-cop31",
+     "title": "World Bank Group Puts Jobs at the Center of Climate Investment at COP31"
+    },
+    {
+     "url": "https://www.worldbank.org/en/news/press-release/2026/11/05/developing-countries-external-debt-surges-to-record-9-4-trillion",
+     "title": "Developing Countries’ External Debt Surges to Record $9.4 Trillion"
+    }
+   ]
+  },
+  "bis-speeches": {
+   "collectedAt": "2026-12-15T16:08:15.273Z",
+   "articles": [
+    {
+     "url": "https://www.bis.org/speeches/20261215-address-africanenda-foundation-siips-2026-report-launch",
+     "title": "Speech 15 Dec 2026 Address - AfricaNenda Foundation SIIPS 2026 Report launch Address by Dr Priscilla Muthoora Thakoor, Governor of the Bank of Mauritius, at the"
+    },
+    {
+     "url": "https://www.bis.org/speeches/20261215-bank-resilience-age-ai-and-emerging-risks-cryptography",
+     "title": "Speech 15 Dec 2026 Bank resilience in the age of AI and emerging risks to cryptography Opening remarks by Mr Frank Elderson, Member of the Executive Board of th"
+    },
+    {
+     "url": "https://www.bis.org/speeches/20261215-modernising-uk-financial-markets-experimentation-adoption",
+     "title": "Speech 15 Dec 2026 Modernising UK financial markets - from experimentation to adoption Speech by Mr Andrew Bailey, Governor of the Bank of England, at the UK Po"
+    },
+    {
+     "url": "https://www.bis.org/speeches/20261215-continuous-improvement-financial-stability-analysis",
+     "title": "Speech 15 Dec 2026 Continuous improvement in financial stability analysis Speech by Ms Lisa D Cook, Member of the Board of Governors of the Federal Reserve Syst"
+    },
+    {
+     "url": "https://www.bis.org/speeches/20261215-central-bank-eswatini-foreign-exchange-support-and-retail-bond-programmes",
+     "title": "Speech 15 Dec 2026 The Central Bank of Eswatini Foreign Exchange Support and Retail Bond Programmes Remarks by Mr Phil Mnisi, Governor of the Central Bank of Es"
+    }
+   ]
+  },
+  "riotinto": {
+   "collectedAt": "2026-12-15T16:08:15.273Z",
+   "articles": [
+    {
+     "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-enters-into-heads-of-agreement-for-proposed-transfer-of-majority-ownership-of-borates-business-to-freedom-borates",
+     "title": "14 December 2026 Rio Tinto enters into Heads of Agreement for proposed transfer of majority ownership of Borates business to Freedom Borates LONDON--(BUSINESS W"
+    },
+    {
+     "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+     "title": "14 December 2026 Rio Tinto strengthens performance, exceeds commitments and accelerates growth Notice to ASX/LSE LONDON--(BUSINESS WIRE)-- Rio Tinto today provi"
+    },
+    {
+     "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-announces-2-75-billion-streaming-agreement-with-franco-nevada",
+     "title": "09 December 2026 Rio Tinto announces $2.75 billion streaming agreement with Franco-Nevada Notice to ASX/LSE LONDON--(BUSINESS WIRE)-- Rio Tinto, through a wholl"
+    },
+    {
+     "url": "https://www.riotinto.com/en/news/stories/adapting-for-extreme-heat",
+     "title": "Adapting for extreme heat Preparing to manage hotter conditions at mine sites as the climate changes"
+    },
+    {
+     "url": "https://www.riotinto.com/en/news/stories/what-is-lithium",
+     "title": "What is lithium? Lithium batteries enable a range of modern technologies, from the smartphone in your pocket to satellites orbiting Earth. But there’s more to l"
+    }
+   ]
+  },
+  "iea-news": {
+   "collectedAt": "2026-12-15T16:08:15.273Z",
+   "articles": [
+    {
+     "url": "https://www.iea.org/news/electricity-jobs-surge-even-as-global-energy-employment-growth-slows-amid-economic-and-geopolitical-uncertainty",
+     "title": "World Energy Employment Electricity jobs surge even as global energy employment growth slows amid economic and geopolitical uncertainty 15 December 2026"
+    },
+    {
+     "url": "https://www.iea.org/commentaries/turning-energy-security-commitments-into-action-can-strengthen-southeast-asia-s-resilience",
+     "title": "Commentary Turning energy security commitments into action can strengthen Southeast Asia’s resilience 11 December 2026"
+    },
+    {
+     "url": "https://www.iea.org/news/iea-convenes-government-and-industry-leaders-to-address-key-issues-in-fast-moving-field-of-energy-and-ai",
+     "title": "Artificial Intelligence IEA convenes government and industry leaders to address key issues in fast-moving field of energy and AI 10 December 2026"
+    },
+    {
+     "url": "https://www.iea.org/news/new-podcast-episode-examines-the-challenges-facing-the-worlds-electricity-grids",
+     "title": "News New podcast episode examines the challenges facing the world’s electricity grids 03 December 2026"
+    },
+    {
+     "url": "https://www.iea.org/commentaries/why-useful-energy-is-key-to-understanding-global-energy-trends",
+     "title": "Commentary Why ‘useful energy’ is key to understanding global energy trends 30 November 2026"
+    }
+   ]
+  },
+  "lockheed": {
+   "collectedAt": "2026-12-15T16:08:15.273Z",
+   "articles": [
+    {
+     "url": "https://news.lockheedmartin.com/2026-12-10-Lockheed-Martin-Announces-Upcoming-Flight-Test-of-New-Kill-Vehicle",
+     "title": "Lockheed Martin Announces Upcoming Flight Test of New Kill Vehicle"
+    },
+    {
+     "url": "https://news.lockheedmartin.com/2026-12-10-Lockheed-Martin-and-OpenAI-Expand-Collaboration-to-Accelerate-Productivity-and-Support-National-Security",
+     "title": "Lockheed Martin and OpenAI Expand Collaboration to Accelerate Productivity and Support National Security"
+    },
+    {
+     "url": "https://news.lockheedmartin.com/2026-12-10-Lockheed-Martin-Demonstrates-AI-Enabled-Drone-Swarms-for-Future-Battlefields",
+     "title": "Lockheed Martin Demonstrates AI-Enabled Drone Swarms for Future Battlefields"
+    },
+    {
+     "url": "https://news.lockheedmartin.com/2026-12-09-Lockheed-Martin-Celebrates-Record-Breaking-25-Year-Mars-Odyssey-Mission",
+     "title": "Lockheed Martin Celebrates Record-Breaking 25-Year Mars Odyssey Mission"
+    },
+    {
+     "url": "https://news.lockheedmartin.com/2026-12-09-Lockheed-Martin-Continues-Testing-in-IFPC-2nd-Interceptor-Program",
+     "title": "Lockheed Martin Continues Testing in IFPC 2nd Interceptor Program"
+    }
+   ]
+  },
+  "fao-news": {
+   "collectedAt": "2026-12-15T16:08:15.273Z",
+   "articles": [
+    {
+     "url": "https://www.fao.org/newsroom/detail/fao-puts-60-years-of-water-data-and-live-satellite-monitoring-in-countries&",
+     "title": "FAO puts 60 years of water data and live satellite monitoring in countries' hands to fight drought"
+    },
+    {
+     "url": "https://www.fao.org/newsroom/fao-blog/detail/fao-blog/2026/11/16/building-a-future-beyond-the-next-harvest/en",
+     "title": "Building a future beyond the next harvest"
+    }
+   ]
+  },
+  "syngenta": {
+   "collectedAt": "2026-12-15T16:08:15.273Z",
+   "articles": [
+    {
+     "url": "https://www.syngenta.com/media/media-releases/2026/syngenta-group-reports-q3-9m-2026-results",
+     "title": "30.10.2026 Syngenta Group Reports Q3/9M 2026 Results Find out more"
+    },
+    {
+     "url": "https://www.syngenta.com/media/media-releases/2026/breakthrough-increases-crop-yields-using-plants-natural-mechanisms",
+     "title": "22.09.2026 Major scientific breakthrough increases crop yields by using the plant’s own natural mechanisms Find out more"
+    },
+    {
+     "url": "https://www.syngenta.com/media/media-releases/2026/syngenta-groups-subsidiary-syngenta-ag-publishes-its-2026-half-year",
+     "title": "27.08.2026 Syngenta Group’s subsidiary, Syngenta AG, publishes its 2026 half year results Find out more"
+    },
+    {
+     "url": "https://www.syngenta.com/media/syngenta-cease-operations-grangemouth-uk-site",
+     "title": "Syngenta to cease operations at Grangemouth, UK site Syngenta today confirmed it will cease operations at its Grangemouth, UK, manufacturing site 2 December 202"
+    },
+    {
+     "url": "https://www.syngenta.com/media/syngenta-responds-Public-Eye-Unearthed",
+     "title": "Syngenta responds to Public Eye and Unearthed Pesticide poisoning in Brazil: why the evidence needs to be represented accurately 16 November 2026 Read the state"
+    }
+   ]
+  },
+  "bbc-world": {
+   "collectedAt": "2026-12-15T16:08:15.273Z",
+   "articles": [
+    {
+     "url": "https://www.bbc.com/news/articles/cr8682j969d2o",
+     "title": "Will the Nvidia scandal help rival chip makers? With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share? 16 hrs ago Techn"
+    },
+    {
+     "url": "https://www.bbc.com/news/articles/cj3vgql02452o",
+     "title": "4 hrs ago Ethiopian migrants drown crossing Zambia's Zambezi River It is unclear where they were heading, but Zambia lies on a major migration route to southern"
+    }
+   ]
+  },
+  "aljazeera": {
+   "collectedAt": "2026-12-15T16:08:15.273Z",
+   "articles": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot",
+     "title": "Netanyahu mobilises supporters against Israel’s new Eisenkot government"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/15/iran-hardliners-upset-after-sidelined-reformist-khatami-calls-for-change",
+     "title": "Iran hardliners upset after sidelined reformist Khatami calls for change"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/15/how-floridas-crackdown-on-cair-could-have-consequences-beyond-us-muslims",
+     "title": "How Florida’s crackdown on CAIR could have consequences beyond US Muslims"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/15/tunisias-court-upholds-life-sentence-for-rached-ghannouchi",
+     "title": "Tunisia court upholds life sentence for Rached Ghannouchi"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/15/uk-battles-hamas-in-court-over-terror-group-designation",
+     "title": "UK battles Hamas in court over ‘terror group’ designation"
+    }
+   ]
+  },
+  "guardian-env": {
+   "collectedAt": "2026-12-15T16:08:15.273Z",
+   "articles": [
+    {
+     "url": "https://www.theguardian.com/info/2016/jan/25/content-funding",
+     "title": "Learn more about Guardian Labs content"
+    },
+    {
+     "url": "https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino",
+     "title": "Jumbo squid may invade California waters warmed by El Niño"
+    },
+    {
+     "url": "https://www.theguardian.com/environment/2026/dec/14/what-makes-people-happy-research",
+     "title": "What really makes people happy? After analysing 1m data points, these researchers think they know"
+    },
+    {
+     "url": "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets",
+     "title": "Scotland to oppose Burnham’s plans to cut UK electric vehicle targets"
+    },
+    {
+     "url": "https://www.theguardian.com/environment/2026/dec/14/poland-biaowieza-europe-last-primeval-forest-wildwood-aoe",
+     "title": "Patrolled by wolves and grazed by bison: a walk in Europe’s last primeval forest"
+    }
+   ]
+  },
+  "mckinsey": {
+   "collectedAt": "2026-12-15T16:08:15.273Z",
+   "articles": [
+    {
+     "url": "https://www.mckinsey.com/capabilities/operations/how-we-help-clients/how-m-group-built-a-platform-led-operating-model-to-deliver-better-and-faster-outcomes-for-its-clients",
+     "title": "How M Group built a platform-led operating model to deliver better and faster outcomes for its clients"
+    },
+    {
+     "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/what-is-the-agentic-factory-an-update-to-the-machinery-of-transformation-for-financial-services-businesses",
+     "title": "What is the agentic factory? An update to the machinery of transformation for financial-services businesses"
+    },
+    {
+     "url": "https://www.mckinsey.com/featured-insights/mckinsey-on-lives-and-legacies/2026-volume-4",
+     "title": "An architect of modern media, a literary champion, and a retail revolutionary"
+    },
+    {
+     "url": "https://www.mckinsey.com/featured-insights/charts/customers-beat-banks-to-ai",
+     "title": "Customers beat banks to AI"
+    },
+    {
+     "url": "https://www.mckinsey.com/featured-insights/themes/browsing-bots-are-reshaping-the-shopping-experience",
+     "title": "Browsing bots are reshaping the shopping experience"
+    }
+   ]
+  },
+  "prnewswire": {
+   "collectedAt": "2026-12-15T16:08:15.273Z",
+   "articles": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/data-analytics-market-to-hit-usd-209-8-billion-by-2032-driven-by-ai-adoption-and-cloud-analytics-expansion-says-mordor-intelligence-302968076.html",
+     "title": "Data Analytics Market to Hit USD 209.8 Billion by 2032 Driven by AI Adoption and Cloud Analytics Expansion, Says Mordor Intelligence"
+    },
+    {
+     "url": "https://www.prnewswire.com/news-releases/broward-county-administrator-names-kara-franker-president-and-ceo-of-visit-lauderdale-302968083.html",
+     "title": "Broward County Administrator Names Kara Franker President and CEO of Visit Lauderdale"
+    },
+    {
+     "url": "https://www.prnewswire.com/news-releases/gatorade-returns-to-fc-barcelona-as-official-hydration-partner-302968078.html",
+     "title": "Gatorade® Returns to FC Barcelona as Official Hydration Partner"
+    },
+    {
+     "url": "https://www.prnewswire.com/news-releases/mesirow-names-leah-jones-chief-marketing-officer-302968077.html",
+     "title": "Mesirow Names Leah Jones Chief Marketing Officer"
+    },
+    {
+     "url": "https://www.prnewswire.com/news-releases/lytx-ranks-first-for-innovation-and-growth-in-frost--sullivan-video-telematics-market-analysis-302967280.html",
+     "title": "Lytx Ranks First for Innovation and Growth in Frost & Sullivan Video Telematics Market Analysis"
+    }
+   ]
+  },
+  "prnewswire-ind": {
+   "collectedAt": "2026-12-15T16:08:15.273Z",
+   "articles": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/foreword-companies-acquires-one-point-partitions-accelerating-its-expansion-as-a-national-commercial-construction-powerhouse-302966749.html",
+     "title": "Foreword Companies Acquires One Point Partitions, Accelerating Its Expansion as a National Commercial Construction Powerhouse"
+    },
+    {
+     "url": "https://www.prnewswire.com/news-releases/raysecur-awarded-tsa-contract-to-develop-handheld-t-ray-screening-technology-302968068.html",
+     "title": "RaySecur® Awarded TSA Contract to Develop Handheld T-Ray Screening Technology"
+    },
+    {
+     "url": "https://www.prnewswire.com/news-releases/ge-aerospace-to-invest-350-million-in-new-southwest-ohio-facility-302968023.html",
+     "title": "GE Aerospace to Invest $350 Million in New Southwest Ohio Facility"
+    },
+    {
+     "url": "https://www.prnewswire.com/news-releases/gravitics-selects-manufacturo-to-support-its-manufacturing-operations-302968050.html",
+     "title": "Gravitics selects Manufacturo to support its manufacturing operations"
+    },
+    {
+     "url": "https://www.prnewswire.com/news-releases/terrepower-names-richard-longsdorf-chief-technology-officer-302968064.html",
+     "title": "TERREPOWER Names Richard Longsdorf Chief Technology Officer"
+    }
+   ]
+  },
+  "msf": {
+   "collectedAt": "2026-12-15T16:08:15.273Z",
+   "articles": [
+    {
+     "url": "https://www.msf.org/medical-activities",
+     "title": "Medical Activities Learn about how, why, and where MSF teams respond to different diseases around the world, and the challenges we face in providing treatment. "
+    },
+    {
+     "url": "https://www.msf.org/crisis-settings",
+     "title": "Crisis Settings Learn about the different contexts and situations in which MSF teams respond to provide care, including war and natural disaster settings, and h"
+    },
+    {
+     "url": "https://www.msf.org/focus",
+     "title": "In Focus Learn about our response and our work in depth on specific themes and events. Learn more"
+    },
+    {
+     "url": "https://www.msf.org/democratic-republic-congo-drc",
+     "title": "Democratic Republic of Congo (DRC)"
+    },
+    {
+     "url": "https://www.msf.org/how-we-are-run",
+     "title": "Our offices around the world"
+    }
+   ]
+  },
+  "worldbank-edu": {
+   "collectedAt": "2026-12-15T16:08:15.273Z",
+   "articles": [
+    {
+     "url": "https://www.worldbank.org/en/news/feature/2026/11/18/from-straw-to-permanent-classrooms-transforming-learning-environments-in-niger",
+     "title": "https://www.worldbank.org/en/news/feature/2026/11/18/from-straw-to-permanent-classrooms-transforming-learning-environments-in-niger"
+    },
+    {
+     "url": "https://www.worldbank.org/en/news/feature/2026/10/02/small-ai-big-learning-possibilities",
+     "title": "https://www.worldbank.org/en/news/feature/2026/10/02/small-ai-big-learning-possibilities"
+    },
+    {
+     "url": "https://www.worldbank.org/en/news/press-release/2025/02/28/world-bank-approves-us-100-million-project-to-strengthen-higher-education-and-boost-employability-in-tunisia",
+     "title": "https://www.worldbank.org/en/news/press-release/2025/02/28/world-bank-approves-us-100-million-project-to-strengthen-higher-education-and-boost-employability-in-"
+    },
+    {
+     "url": "https://www.worldbank.org/en/news/feature/2026/07/02/a-debt-for-development-swap-for-angola-expands-access-to-education",
+     "title": "https://www.worldbank.org/en/news/feature/2026/07/02/a-debt-for-development-swap-for-angola-expands-access-to-education"
+    },
+    {
+     "url": "https://www.worldbank.org/en/news/feature/2026/03/27/welcome-to-the-workforce-how-rwanda-trained-and-certified-24-000-teachers-in-less-than-one-year",
+     "title": "https://www.worldbank.org/en/news/feature/2026/03/27/welcome-to-the-workforce-how-rwanda-trained-and-certified-24-000-teachers-in-less-than-one-year"
+    }
+   ]
+  }
+ }
+}
