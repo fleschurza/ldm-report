@@ -170,35 +170,35 @@
 const SITES = [
   // O — Public Administration & Defence / International
   { id:'un-press',     sector:'O', sectorName:'Public Administration & Defence', url:'https://press.un.org/en', name:'UN Press Releases', desc:'Dense with governance euphemisms, security language, and humanitarian framing.' },
-  { id:'nato-news',    sector:'O', sectorName:'Public Administration & Defence', url:'https://www.nato.int/cps/en/natohq/news.htm', name:'NATO News', desc:'Military operational language, collective defence framing, deterrence doctrine.' },
+  { id:'nato-news',    sector:'O', sectorName:'Public Administration & Defence', url:'https://www.nato.int/en/news-and-events/articles/news', name:'NATO News', desc:'Military operational language, collective defence framing, deterrence doctrine.' },
   { id:'dod-releases', sector:'O', sectorName:'Public Administration & Defence', url:'https://www.defense.gov/News/Releases/', name:'US DoD Press Releases', desc:'Kinetic operations, force protection, neutralisation, non-combatant language.' },
   { id:'icrc-news',    sector:'O', sectorName:'Public Administration & Defence', url:'https://www.icrc.org/en/news', name:'ICRC News', desc:'IHL framing, protection of civilians, detention, armed conflict language.' },
   { id:'un-ohchr',     sector:'O', sectorName:'Public Administration & Defence', url:'https://www.ohchr.org/en/stories', name:'UN OHCHR Stories', desc:'Human rights language, structural violations, detention, population displacement.' },
 
   // K — Finance & Insurance
   { id:'imf-reports',  sector:'K', sectorName:'Finance & Insurance', url:'https://www.imf.org/en/Publications/CR', name:'IMF Country Reports', desc:'Structural adjustment, fiscal consolidation, conditionality, labour flexibility.' },
-  { id:'worldbank-pr', sector:'K', sectorName:'Finance & Insurance', url:'https://www.worldbank.org/en/news', name:'World Bank News', desc:'Poverty reduction, capacity building, good governance, human capital.' },
-  { id:'bis-speeches', sector:'K', sectorName:'Finance & Insurance', url:'https://www.bis.org/cbspeeches/', name:'BIS Central Bank Speeches', desc:'Financial stability, macroprudential, systemic risk, credit reallocation.' },
+  { id:'worldbank-pr', sector:'K', sectorName:'Finance & Insurance', url:'https://www.worldbank.org/ext/en/news', name:'World Bank News', desc:'Poverty reduction, capacity building, good governance, human capital.' },
+  { id:'bis-speeches', sector:'K', sectorName:'Finance & Insurance', url:'https://www.bis.org/speeches/central-bank', name:'BIS Central Bank Speeches', desc:'Financial stability, macroprudential, systemic risk, credit reallocation.' },
 
   // B — Mining & Quarrying
   { id:'shell-news',   sector:'B', sectorName:'Mining & Quarrying', url:'https://www.shell.com/news-and-insights/newsroom.html', name:'Shell Newsroom', desc:'Net zero commitments, carbon offsetting, natural capital, energy transition.' },
-  { id:'bp-news',      sector:'B', sectorName:'Mining & Quarrying', url:'https://www.bp.com/en/global/corporate/news-and-insights/press-releases.html', name:'BP Press Releases', desc:'Carbon neutrality, biodiversity net gain, Scope 3 emissions, greenwashing.' },
+  { id:'bp-news',      sector:'B', sectorName:'Mining & Quarrying', url:'https://www.bp.com/press-and-publications/press-releases', name:'BP Press Releases', desc:'Carbon neutrality, biodiversity net gain, Scope 3 emissions, greenwashing.' },
   { id:'riotinto',     sector:'B', sectorName:'Mining & Quarrying', url:'https://www.riotinto.com/en/news', name:'Rio Tinto News', desc:'Resettlement, biodiversity offsetting, community engagement, tailings.' },
   { id:'glencore',     sector:'B', sectorName:'Mining & Quarrying', url:'https://www.glencore.com/media-and-insights/news', name:'Glencore News', desc:'Responsible sourcing, supply chain due diligence, community impact.' },
 
   // D — Energy Supply
   { id:'iea-news',     sector:'D', sectorName:'Energy Supply', url:'https://www.iea.org/news', name:'IEA News', desc:'Energy security, transition pathways, carbon capture, tipping points.' },
   { id:'irena-news',   sector:'D', sectorName:'Energy Supply', url:'https://www.irena.org/News', name:'IRENA News', desc:'Green growth, clean energy transition, nature-based solutions.' },
-  { id:'enel-press',   sector:'D', sectorName:'Energy Supply', url:'https://www.enel.com/media/press', name:'Enel Press Releases', desc:'Net zero, circular economy, ecosystem services, carbon budget.' },
+  { id:'enel-press',   sector:'D', sectorName:'Energy Supply', url:'https://www.enel.com/media/explore/search-press-releases', name:'Enel Press Releases', desc:'Net zero, circular economy, ecosystem services, carbon budget.' },
 
   // C — Manufacturing
   { id:'lockheed',     sector:'C', sectorName:'Manufacturing — Defence', url:'https://news.lockheedmartin.com/', name:'Lockheed Martin News', desc:'Precision engagement, force protection, deterrence, multi-domain operations.' },
   { id:'boeing-def',   sector:'C', sectorName:'Manufacturing — Defence', url:'https://www.boeing.com/defense', name:'Boeing Defence', desc:'Lethality, sustainment, neutralisation, next-generation systems.' },
-  { id:'basf-press',   sector:'C', sectorName:'Manufacturing', url:'https://www.basf.com/global/en/media/news-releases.html', name:'BASF Press Releases', desc:'Chemical safety, biodiversity, circular economy, Scope 1/2/3 emissions.' },
+  { id:'basf-press',   sector:'C', sectorName:'Manufacturing', url:'https://www.basf.com/global/en/media/news-releases', name:'BASF Press Releases', desc:'Chemical safety, biodiversity, circular economy, Scope 1/2/3 emissions.' },
 
   // A — Agriculture, Forestry & Fishing
   { id:'fao-news',     sector:'A', sectorName:'Agriculture, Forestry & Fishing', url:'https://www.fao.org/newsroom/en/', name:'FAO Newsroom', desc:'Food security, smallholder displacement, land rights, agri-food systems.' },
-  { id:'syngenta',     sector:'A', sectorName:'Agriculture, Forestry & Fishing', url:'https://www.syngenta.com/en/media', name:'Syngenta Media', desc:'Sustainable agriculture, crop protection, biodiversity, pesticide language.' },
+  { id:'syngenta',     sector:'A', sectorName:'Agriculture, Forestry & Fishing', url:'https://www.syngenta.com/media', name:'Syngenta Media', desc:'Sustainable agriculture, crop protection, biodiversity, pesticide language.' },
 
   // J — Information & Communication — Media
   { id:'reuters',      sector:'J', sectorName:'Information & Communication — Media', url:'https://www.reuters.com/world/', name:'Reuters World News', desc:'Broad coverage — conflict, economics, climate. High phrase density.' },
@@ -214,10 +214,10 @@ const SITES = [
 
   // Q — Human Health & Social Work
   { id:'who-news',     sector:'Q', sectorName:'Human Health & Social Work', url:'https://www.who.int/news', name:'WHO News', desc:'Health security, essential medicines, mortality data, humanitarian exemptions.' },
-  { id:'msf',          sector:'Q', sectorName:'Human Health & Social Work', url:'https://www.msf.org/news', name:'MSF (Doctors Without Borders)', desc:'Medical access, conflict zones, civilian harm, detention health.' },
+  { id:'msf',          sector:'Q', sectorName:'Human Health & Social Work', url:'https://www.msf.org/latest-portal', name:'MSF (Doctors Without Borders)', desc:'Medical access, conflict zones, civilian harm, detention health.' },
 
   // P — Education
-  { id:'worldbank-edu',sector:'P', sectorName:'Education', url:'https://www.worldbank.org/en/topic/education', name:'World Bank Education', desc:'Human capital, learning poverty, skills transition, labour market.' },
+  { id:'worldbank-edu',sector:'P', sectorName:'Education', url:'https://www.worldbank.org/ext/en/topic/education', name:'World Bank Education', desc:'Human capital, learning poverty, skills transition, labour market.' },
 ];
 
 // ── State ────────────────────────────────────────────────────────────────────
